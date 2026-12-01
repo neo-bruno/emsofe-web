@@ -1,0 +1,24 @@
+:root {
+  /* Fondo principal */
+  --emsofe-bg: #06172B;
+  --emsofe-bg-secondary: #081C32;
+  --emsofe-surface: #0B2037;
+
+  /* Dorado champán */
+  --emsofe-gold: #E9B85D;
+  --emsofe-gold-light: #F5CE82;
+  --emsofe-gold-dark: #B98636;
+
+  /* Textos */
+  --emsofe-white: #F5F7FA;
+  --emsofe-text: #D5DDE8;
+  --emsofe-muted: #91A0B3;
+
+  /* Bordes */
+  --emsofe-border: rgba(233, 184, 93, 0.48);
+  --emsofe-border-soft: rgba(255, 255, 255, 0.12);
+
+  /* Geometría */
+  --emsofe-radius: 14px;
+  --emsofe-container: 1440px;
+}
